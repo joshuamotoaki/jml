@@ -2,6 +2,7 @@
 import Header from "../components/Header.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import ToolIndex from "../components/ToolIndex.astro";
+import "../styles/home-typography.css";
 ---
 
 <BaseLayout>
@@ -25,7 +26,7 @@ import ToolIndex from "../components/ToolIndex.astro";
     <div
       class="absolute bottom-[30%] md:bottom-0 left-2 rotate-270 origin-top-left z-50"
     >
-      <h2 class="text-h3 md:text-h2 italic font-ultralight">
+      <h2 class="text-h3 md:text-h2 italic font-eclipse">
         Joshua Motoaki Lau
       </h2>
     </div>
@@ -34,15 +35,17 @@ import ToolIndex from "../components/ToolIndex.astro";
       class="hidden md:block absolute bottom-1/2 left-[20%] w-[40%] top-[30%] z-50"
     >
       <div class="w-full h-full flex flex-col gap-2">
-        <h3 class="text-h5">
+        <h3 class="text-h5 font-eclipse text-pretty">
           There is no reason not to consider the world as one gigantic painting.
         </h3>
-        <div class="text-h6 text-dark-hover">- Robert Rauschenberg</div>
+        <div class="text-h6 text-dark-hover font-eclipse">
+          - Robert Rauschenberg
+        </div>
         <div class="flex-1 flex items-start justify-between gap-6 pt-6">
           <ToolIndex headingId="desktop-tools-heading" />
           <div class="space-y-4">
             <div class="flex flex-col">
-              <h4 class="font-bold">Social Media</h4>
+              <h4 class="font-semibold">Social Media</h4>
               <a
                 class="nav-button"
                 target="_blank"
@@ -68,7 +71,7 @@ import ToolIndex from "../components/ToolIndex.astro";
           </div>
         </div>
 
-        <div id="kizaki" class="mt-8 text-xl z-50">
+        <div id="kizaki" class="mt-8 text-xl z-50 font-eclipse">
           <p>
             Building coordination technology at
             <a
@@ -90,14 +93,14 @@ import ToolIndex from "../components/ToolIndex.astro";
     </div>
 
     <div
-      class="absolute top-[10%] right-8 w-[50%] md:hidden space-y-4 pt-4 z-50"
+      class="absolute top-[10%] right-8 w-[50%] md:hidden space-y-4 pt-4 z-50 pointer-events-none"
     >
-      <div id="kizaki" class="mt-16 text-xl">
+      <div id="kizaki" class="mt-16 text-xl font-eclipse">
         <p>
           Building coordination technology at
           <a
             class="underline underline-offset-2 italic -space-x-1 hover:brightness-120 duration-150
-              whitespace-nowrap z-50"
+              whitespace-nowrap z-50 pointer-events-auto"
             target="_blank"
             href="https://kizaki.ai/"
           >
@@ -120,7 +123,7 @@ import ToolIndex from "../components/ToolIndex.astro";
       class="absolute bottom-[5%] left-2 w-[35%] md:hidden space-y-4 pt-4 z-50"
     >
       <div class="flex flex-col">
-        <h4 class="font-bold">Social Media</h4>
+        <h4 class="font-semibold">Social Media</h4>
         <a
           class="nav-button"
           target="_blank"

@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "Kizaki Eclipse Studio";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/KizakiEclipseStudio-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kizaki Eclipse Studio";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("/fonts/KizakiEclipseStudio-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kizaki Serif Studio";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/KizakiSerifStudio-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kizaki Serif Studio";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("/fonts/KizakiSerifStudio-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Kizaki Serif Studio";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/KizakiSerifStudio-SemiBold.woff2") format("woff2");
+}
+
+#cont,
+.about-content {
+  font-family: "Kizaki Serif Studio", Georgia, serif;
+}
+
+header nav,
+.about-content h2,
+.font-eclipse {
+  font-family: "Kizaki Eclipse Studio", Georgia, serif;
+}
